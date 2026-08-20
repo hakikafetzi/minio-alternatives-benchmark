@@ -1,0 +1,27 @@
+\begin{table}[H]
+\centering
+\begin{tabular}{llrrrrrrrr}
+\toprule
+ &  & \multicolumn{4}{c}{\textbf{sequenziell}} & \multicolumn{4}{c}{\textbf{parallel}} \\
+\cmidrule(lr){3-6} \cmidrule(lr){7-10}
+\textbf{System} & \textbf{Zustand} & \textbf{K} & \textbf{M} & \textbf{G} & \textbf{Z} & \textbf{K} & \textbf{M} & \textbf{G} & \textbf{Z} \\
+\midrule
+MinIO & Ruhezustand & 83,3 & 73,9 & 82,4 & 94,3 & 96,5 & 78,7 & 81,8 & 97,1 \\
+ & unter Last & 190,0 & 149,3 & 115,1 & 126,5 & 158,1 & 230,8 & 193,8 & 194,8 \\
+\midrule
+Ceph & Ruhezustand & 605,6 & 605,6 & 604,5 & 606,8 & 605,5 & 615,4 & 601,0 & 609,0 \\
+ & unter Last & 636,1 & 648,8 & 646,6 & 645,8 & 674,1 & 694,2 & 625,6 & 633,3 \\
+\midrule
+SeaweedFS & Ruhezustand & 67,7 & 101,0 & 72,0 & 92,4 & 86,1 & 84,1 & 97,9 & 82,7 \\
+ & unter Last & 156,8 & 384,0 & 554,9 & 636,4 & 175,7 & 444,6 & 1076,2 & 1326,6 \\
+\midrule
+RustFS & Ruhezustand & 137,3 & 167,2 & 164,1 & 146,3 & 167,8 & 135,9 & 123,0 & 148,1 \\
+ & unter Last & 207,1 & 221,2 & 224,1 & 249,9 & 232,6 & 299,1 & 386,2 & 291,5 \\
+\midrule
+Garage & Ruhezustand & 22,0 & 4,3 & 2,3 & 3,0 & 9,6 & 24,7 & 15,2 & 3,3 \\
+ & unter Last & 23,6 & 23,6 & 3,6 & 23,2 & 43,3 & 25,9 & 25,6 & 44,3 \\
+\bottomrule
+\end{tabular}
+\caption{Arbeitsspeicherbedarf je System, Zustand und Szenario in MiB}
+\label{tab:speicher}
+\end{table}

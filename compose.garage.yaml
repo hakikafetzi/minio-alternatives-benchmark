@@ -1,0 +1,28 @@
+name: garage
+
+services:
+  garage:
+    image: dxflrs/garage:v2.3.0
+    command: ["/garage", "server", "--single-node", "--default-access-key"]
+    environment:
+      GARAGE_DEFAULT_ACCESS_KEY: ${S3_ACCESS_KEY}
+      GARAGE_DEFAULT_SECRET_KEY: ${S3_SECRET_KEY}
+    volumes:
+      - ./garage/garage.toml:/etc/garage.toml:ro
+      - data:/var/lib/garage
+    labels:
+      role: storage
+
+  benchmark-client:
+    build: ./benchmark_client
+    image: benchmark-client:1
+    profiles: ["tools"]
+    environment:
+      S3_ENDPOINT: garage:3900
+      S3_ACCESS_KEY: ${S3_ACCESS_KEY}
+      S3_SECRET_KEY: ${S3_SECRET_KEY}
+    volumes:
+      - ./measurements:/measurements
+
+volumes:
+  data:

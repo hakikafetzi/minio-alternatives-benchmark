@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Szenario} & \textbf{Ausführungsart} & \textbf{MinIO} & \textbf{Ceph} & \textbf{SeaweedFS} & \textbf{RustFS} & \textbf{Garage} \\
+\midrule
+K & sequenziell & 53,94 & 40,71 & 51,70 & 52,12 & 48,84 \\
+ & parallel & 4,40 & 4,22 & 4,34 & 4,34 & 4,30 \\
+\midrule
+M & sequenziell & 2575,17 & 2393,34 & 2528,59 & 2597,09 & 2213,37 \\
+ & parallel & 1073,40 & 1031,02 & 1058,50 & 1059,34 & 1041,58 \\
+\midrule
+G & sequenziell & 3150,65 & 2972,05 & 2913,98 & 3188,07 & 3029,75 \\
+ & parallel & 5765,38 & 5473,82 & 5456,13 & 5682,48 & 5118,98 \\
+\midrule
+Z & sequenziell & 3227,95 & 3111,24 & 3076,98 & 3224,84 & 3118,44 \\
+ & parallel & 7731,48 & 7498,21 & 7415,43 & 7696,33 & 6254,59 \\
+\bottomrule
+\end{tabular}
+\caption{Durchsatz beim Herunterladen je System und Szenario in Mbit/s}
+\label{tab:messwerte-bandwidth-objects-download}
+\end{table}

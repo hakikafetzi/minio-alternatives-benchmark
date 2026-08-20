@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Szenario} & \textbf{Ausführungsart} & \textbf{MinIO} & \textbf{Ceph} & \textbf{SeaweedFS} & \textbf{RustFS} & \textbf{Garage} \\
+\midrule
+K & sequenziell & 0,117 & 0,116 & 0,116 & 0,142 & 0,111 \\
+ & parallel & 0,117 & 0,117 & 0,110 & 0,147 & 0,112 \\
+\midrule
+M & sequenziell & 0,115 & 0,116 & 0,115 & 0,128 & 0,111 \\
+ & parallel & 0,120 & 0,116 & 0,115 & 0,127 & 0,112 \\
+\midrule
+G & sequenziell & 0,094 & 0,094 & 0,094 & 0,097 & 0,091 \\
+ & parallel & 0,093 & 0,095 & 0,094 & 0,097 & 0,093 \\
+\midrule
+Z & sequenziell & 0,091 & 0,093 & 0,091 & 0,093 & 0,092 \\
+ & parallel & 0,092 & 0,093 & 0,090 & 0,095 & 0,092 \\
+\bottomrule
+\end{tabular}
+\caption{Zeit für das Auflisten je System und Szenario in s}
+\label{tab:messwerte-time-objects-list}
+\end{table}
