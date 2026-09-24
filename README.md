@@ -1,7 +1,7 @@
 <h1 align="center">Open-Source-Alternativen zu MinIO</h1>
 
 <p align="center">
-  <strong>Vergleich und Evaluation S3-kompatibler Open-Source-Objektspeicherlösungen</strong><br>
+  <strong>Vergleich und Evaluation S3-kompatibler Objektspeicherlösungen</strong><br>
   Bachelorarbeit von <strong>Haki Kafetzi</strong><br><br>
   Frankfurt University of Applied Sciences · Sommersemester 2026<br>
   <strong> Erstprüfer: </strong> Prof. Dr. Christian Baun · <strong> Zweitprüfer: </strong> Prof. Dr. Thomas Gabel<br>
