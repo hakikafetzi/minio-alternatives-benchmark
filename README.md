@@ -30,7 +30,7 @@ Dieses Repository enthält die im Rahmen der Bachelorarbeit
 
 entwickelte Testumgebung sowie die erhobenen Messdaten und die zugehörige Auswertung.
 
-Untersucht werden vier Open-Source-Objektspeicherlösungen mit S3-kompatibler Schnittstelle, wobei MinIO dabei als Referenzsystem dient.
+Untersucht werden vier Open-Source-Objektspeicherlösungen mit S3-kompatibler Schnittstelle, wobei MinIO als Referenzsystem dient.
 
 | System | Rolle in der Evaluation |
 | --- | --- |
